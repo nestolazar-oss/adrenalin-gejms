@@ -1,0 +1,70 @@
+{
+  "799107594404495413": {
+    "totalWins": 40,
+    "totalTime": 538,
+    "avgTime": 13,
+    "bestTime": 3,
+    "difficulties": {
+      "medium": {
+        "wins": 2,
+        "bestTime": 5
+      },
+      "hard": {
+        "wins": 1,
+        "bestTime": 4
+      },
+      "easy": {
+        "wins": 37,
+        "bestTime": 3
+      }
+    }
+  },
+  "1402049528185618572": {
+    "totalWins": 2,
+    "totalTime": 7,
+    "avgTime": 4,
+    "bestTime": 3,
+    "difficulties": {
+      "easy": {
+        "wins": 2,
+        "bestTime": 3
+      }
+    }
+  },
+  "1439062988316479714": {
+    "totalWins": 1,
+    "totalTime": 5,
+    "avgTime": 5,
+    "bestTime": 5,
+    "difficulties": {
+      "easy": {
+        "wins": 1,
+        "bestTime": 5
+      }
+    }
+  },
+  "1411045320489697446": {
+    "totalWins": 1,
+    "totalTime": 4,
+    "avgTime": 4,
+    "bestTime": 4,
+    "difficulties": {
+      "easy": {
+        "wins": 1,
+        "bestTime": 4
+      }
+    }
+  },
+  "470529920351600642": {
+    "totalWins": 3,
+    "totalTime": 171,
+    "avgTime": 57,
+    "bestTime": 15,
+    "difficulties": {
+      "easy": {
+        "wins": 3,
+        "bestTime": 15
+      }
+    }
+  }
+}
